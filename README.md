@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Resume Analyzer
 
 A professional full-stack Streamlit application that analyzes resumes against a job description using NLP and scoring logic.  
@@ -135,3 +136,7 @@ AI-Resume-Analyzer/
 +-- uploads/
 +-- README.md
 ```
+=======
+# Ai-Resume-Analyzer
+AI-powered Resume Analyzer that evaluates resumes using NLP to identify skills, strengths, and areas for improvement. Provides smart feedback, skill extraction, and ATS-style scoring to help users optimize their resumes for better job opportunities.
+>>>>>>> 373b3149ee5c068568f4aff0158440ca5b427f15
